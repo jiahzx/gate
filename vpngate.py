@@ -68,51 +68,37 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
-  www.leics.police.uk:443#SG 电信优选[www.leics.police.uk 71ms]
-www.broadcom.com:443#SG 电信优选[www.broadcom.com 73ms]
-m.iyf.tv:443#SG 电信优选[m.iyf.tv 75ms]
-spring.io:443#SG 电信优选[spring.io 76ms]
-staticdelivery.nexusmods.com:443#SG 电信优选[staticdelivery.nexusmods.com 77ms]
-www.sage.com:443#SG 电信优选[www.sage.com 77ms]
-www.shopify.com:443#SG 电信优选[www.shopify.com 77ms]
-www.dbs.com.sg:443#SG 电信优选[www.dbs.com.sg 79ms]
-versantstore.pearson.com:443#SG 电信优选[versantstore.pearson.com 80ms]
-funko.com:443#SG 电信优选[funko.com 81ms]
-egov.uscis.gov:443#SG 电信优选[egov.uscis.gov 81ms]
-uspto.gov:443#SG 电信优选[uspto.gov 81ms]
-www.mastervolt.com:443#SG 电信优选[www.mastervolt.com 82ms]
-www.sloomb.com:443#SG 电信优选[www.sloomb.com 82ms]
-www.zendesk.com:443#SG 电信优选[www.zendesk.com 82ms]
-www.giannidelprete.it:443#SG 电信优选[www.giannidelprete.it 83ms]
-www.vmware.com:443#SG 电信优选[www.vmware.com 83ms]
-serviceshub.samsclub.com:443#SG 电信优选[serviceshub.samsclub.com 84ms]
-linear.app:443#SG 电信优选[linear.app 84ms]
-www.sofi.com:443#SG 电信优选[www.sofi.com 84ms]
-coreweave.com:443#SG 电信优选[coreweave.com 85ms]
-stores.staples.com:443#SG 电信优选[stores.staples.com 85ms]
-www.wto.org:443#SG 电信优选[www.wto.org 85ms]
-jobsdb.com:443#SG 电信优选[jobsdb.com 86ms]
-www.bis.gov:443#SG 电信优选[www.bis.gov 86ms]
-openai.com:443#SG 电信优选[openai.com 87ms]
-kickstarter.com:443#SG 电信优选[kickstarter.com 87ms]
-www.akasantech.com:443#SG 电信优选[www.akasantech.com 89ms]
-wppaunz.com:443#SG 电信优选[wppaunz.com 89ms]
-academy.7shifts.com:443#SG 电信优选[academy.7shifts.com 90ms]
-www.gov.il:443#SG 电信优选[www.gov.il 90ms]
-www.crazygames.fr:443#SG 电信优选[www.crazygames.fr 90ms]
-53.fs1.hubspotusercontent-na1.net:443#SG 电信优选[53.fs1.hubspotusercontent-na1.net 90ms]
-www.blibli.com:443#SG 电信优选[www.blibli.com 91ms]
-guide.for.edu.sg:443#SG 电信优选[guide.for.edu.sg 91ms]
-mfa.gov.ua:443#SG 电信优选[mfa.gov.ua 91ms]
-idc.urkeji.com:443#JP 电信优选[idc.urkeji.com 92ms]
-www.dentoncounty.gov:443#SG 电信优选[www.dentoncounty.gov 92ms]
-www.jp.pima.gov:443#SG 电信优选[www.jp.pima.gov 92ms]
-prizepicks.com:443#SG 电信优选[prizepicks.com 93ms]
-www.deepl.com:443#SG 电信优选[www.deepl.com 93ms]
-www.carousell.sg:443#SG 电信优选[www.carousell.sg 96ms]
-store.ubi.com:443#SG 电信优选[store.ubi.com 96ms]
-constitution.congress.gov:443#SG 电信优选[constitution.congress.gov 99ms]
-www.udacity.com:443#SG 电信优选[www.udacity.com 100ms]
+    # 443 优选域名（20 个三网优化核心池）
+    "mfa.gov.ua:443",
+    "saas.sin.fan:443",
+    "store.ubi.com:443",
+    "openai.com:443",
+    "cf.0sm.com:443",
+    "www.shopify.com:443",
+    "cf.877774.xyz:443",
+    "cdns.doon.eu.org:443",
+    "cdn.664667.xyz:443",
+    "www.nexusmods.com:443",
+    "cf.090227.xyz:443",
+    "cloudflare.182682.xyz:443",
+    "cf.licdn.top:443",
+    "freeyx.cloudflare88.eu.org:443",
+    "bestcf.onecf.eu.org:443",
+    "icook.tw:443",
+    "www.visa.com.sg:443",
+    "www.csgo.com:443",
+    "ip.sb:443",
+    "www.cloudflare-cn.com:443",
+    # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
+    "saas.sin.fan:8443",
+    "cf.090227.xyz:8443",
+    "cloudflare.182682.xyz:8443",
+    "cf.877774.xyz:8443",
+    "cf.0sm.com:8443",
+    "openai.com:8443",
+    "www.shopify.com:8443",
+    "www.visa.com.sg:8443",
+    "icook.tw:8443",
     "ip.sb:8443",
 ]
 
